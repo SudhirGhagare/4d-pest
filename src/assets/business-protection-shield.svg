@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" fill="none">
+  <defs>
+    <linearGradient id="rim" x1="30" y1="14" x2="196" y2="242" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff5bd"/>
+      <stop offset=".2" stop-color="#fddc5c"/>
+      <stop offset=".56" stop-color="#c99422"/>
+      <stop offset=".82" stop-color="#ffe990"/>
+      <stop offset="1" stop-color="#a36d17"/>
+    </linearGradient>
+    <linearGradient id="face" x1="49" y1="28" x2="172" y2="222" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#397a49"/>
+      <stop offset=".5" stop-color="#1d4f2d"/>
+      <stop offset="1" stop-color="#10351e"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="53" y1="34" x2="121" y2="154" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="220" height="260" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <path d="M110 245c-4.1-2.2-85-47.4-85-116V43.5L110 14l85 29.5V129c0 68.6-80.9 113.8-85 116Z" fill="#071f12" opacity=".34" filter="url(#shadow)"/>
+  <path d="M110 237c-4.1-2.2-82-45.5-82-108V44.5L110 17l82 27.5V129c0 62.5-77.9 105.8-82 108Z" fill="url(#rim)"/>
+  <path d="M110 224c-15.5-9.2-68-44.3-68-95V56l68-22.8L178 56v73c0 50.7-52.5 85.8-68 95Z" fill="url(#face)" stroke="#ffed9a" stroke-opacity=".75" stroke-width="2"/>
+  <path d="M49 58.2 110 37.7v32.8c0 39.1-21.1 74.4-44.9 94.2C54.4 147.4 42 129.3 42 129V56l7-2.3Z" fill="url(#shine)"/>
+</svg>
