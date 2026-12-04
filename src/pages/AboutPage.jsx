@@ -60,7 +60,6 @@ function AboutPage() {
         <div className="about-introduction-inner">
           <div className="about-copy">
             <p className="section-kicker">Who We Are</p>
-            <h2>About Us</h2>
             <p>
               At 4D Pest Control Services, we believe that a clean, hygienic, and pest-free environment is essential for a healthy and safe life. We are committed to providing reliable, effective, and professional pest management solutions for residential, commercial and industrial establishments.
             </p>
@@ -126,7 +125,7 @@ function AboutPage() {
           <p className="section-kicker">A Message from the Founder</p>
           <h2>Professional, Reliable &amp; Result-Oriented</h2>
           <blockquote>
-            &quot;With my experience in the pest management industry, I established 4D Pest Control Services with a vision to deliver professional, reliable, and result-oriented pest management solutions. My objective is to bring technical expertise, systematic working practices, and customer-focused service together to create safer and healthier environments for our customers.&quot;
+            &quot; I established 4D Pest Control Services with a vision to deliver professional, reliable, and result-oriented pest management solutions. My objective is to bring technical expertise, systematic working practices, and customer-focused service together to create safer and healthier environments for our customers.&quot;
           </blockquote>
           <div className="message-signature">- Prafulla Shinde</div>
         </div>

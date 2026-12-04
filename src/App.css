@@ -132,10 +132,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .why-home-heading h2 { color: var(--green); font-size: clamp(2.2rem, 4.5vw, 3.5rem); }
 .why-home-heading > p:not(.section-kicker) { margin: 1rem 0 1.5rem; color: #4b524d; }
 .reason-grid { display: grid; gap: 0.8rem; }
-.reason-card { position: relative; display: grid; grid-template-columns: 2rem 1fr; align-items: center; gap: 0.8rem; padding: 1rem 1.2rem; background: #fff; border-radius: 10px; }
+.reason-card { position: relative; display: grid; grid-template-columns: 2rem minmax(0, 1fr); align-items: center; gap: 0.35rem 0.8rem; padding: 1rem 1.2rem; background: #fff; border-radius: 10px; }
 .reason-icon { color: var(--green); font-size: 1.4rem; }
-.reason-card h3 { color: var(--green); font-size: 1.3rem; }
-.reason-card p { grid-column: 2; margin: -0.5rem 0 0; color: #4b524d; font-size: 0.95rem; }
+.reason-card .reason-icon { grid-column: 1; grid-row: 1 / span 2; }
+.reason-card h3 { grid-column: 2; grid-row: 1; color: var(--green); font-size: 1.3rem; }
+.reason-card p { grid-column: 2; grid-row: 2; margin: 0; color: #4b524d; font-size: 0.95rem; }
 .concerns-section { position: relative; overflow: hidden; background: #fff; }
 .concerns-section::after { position: absolute; top: -150px; right: -150px; width: 280px; height: 280px; border: 30px solid rgba(95, 138, 111, 0.07); border-radius: 60%; content: ""; pointer-events: none; }
 .concerns-inner { position: relative; z-index: 1; max-width: var(--max); margin: 0 auto; padding: clamp(4rem, 8vw, 6.5rem) clamp(1rem, 4vw, 2.5rem); }
@@ -471,7 +472,9 @@ a.contact-option:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rg
 
 /* Responsive */
 @media (max-width: 800px) {
-  .nav nav { display: none; }
+  .nav { flex-wrap: wrap; row-gap: 0.25rem; }
+  .nav nav { order: 1; display: flex; flex: 0 0 100%; justify-content: space-between; gap: 0.5rem; margin: 0; padding-top: 0.35rem; font-size: 0.9rem; }
+  .nav-services-menu { right: -1rem; left: auto; }
   .about, .method, .founder, .about-introduction-inner, .founder-inner, .vision-mission-grid, .about-why-inner { grid-template-columns: 1fr; }
   .about-banner-inner { min-height: 230px; }
   .about-introduction-inner { gap: 2.5rem; }
@@ -522,9 +525,8 @@ a.contact-option:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rg
   .hero-inner { padding-inline: 3.75rem; }
   .commitment-strip-inner { justify-content: flex-start; }
   .commitment-strip-inner span { white-space: normal; }
-  .reason-card { grid-template-columns: 2rem 2rem 1fr; padding: 0.8rem; }
+  .reason-card { padding: 0.8rem; }
   .concerns-grid, .home-ipm, .home-fourd { grid-template-columns: 1fr; }
-  .reason-card p { grid-column: 3; }
   .home-ipm { margin-left: 0; row-gap: 0.8rem; }
   .home-ipm li { min-height: 0; padding: 1.25rem; }
   .home-cta-inner { grid-template-columns: 1fr; }

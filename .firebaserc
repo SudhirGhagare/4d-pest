@@ -1,6 +1,7 @@
 {
   "projects": {
-    "staging": "dpesrcontrolwebpage"
+    "staging": "dpesrcontrolwebpage",
+    "default": "dpesrcontrolwebpage"
   },
   "targets": {},
   "etags": {}
