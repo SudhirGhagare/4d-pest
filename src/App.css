@@ -467,6 +467,7 @@ a.contact-option:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rg
 .footer-contact address.contact-item .contact-icon { align-self: start; margin-top: 0.2rem; }
 .footer-map { display: grid; justify-items: start; gap: 0.35rem; min-width: 0; }
 .footer-map iframe { width: 100%; min-width: 220px; height: 180px; border: 0; border-radius: 10px; }
+.footer-copyright { max-width: var(--max); margin: 1.25rem auto 0; text-align: left; color: #4b524d; font-size: 0.9rem; }
 .tagline { font: 600 0.85rem "Barlow", sans-serif; letter-spacing: 2px; color: #4b524d; }
 .tagline i { color: var(--red); font-style: normal; margin: 0 0.3rem; }
 

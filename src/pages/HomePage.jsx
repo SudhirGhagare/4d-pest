@@ -356,7 +356,6 @@ export default function HomePage() {
           <div className="concerns-grid">
             {concerns.map((concern, index) => (
               <article key={concern.title}>
-                <span className="concern-mark" aria-hidden="true">0{index + 1}</span>
                 <h3>{concern.title}</h3>
                 <p>{concern.text}</p>
               </article>

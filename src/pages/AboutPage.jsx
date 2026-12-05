@@ -101,7 +101,6 @@ function AboutPage() {
             </div>
           </div>
           <div className="founder-profile">
-            <p className="section-kicker">Leadership</p>
             <h2>About the Founder</h2>
             <p>
               Our Founder Mr. Prafulla Shinde is a B.Sc. Agriculture graduate and was associated with India&apos;s leading pest control businesses since 2020. He founded 4D Pest Control Services on the belief that people, businesses and establishments deserve the best and most effective pest control services.
@@ -112,10 +111,6 @@ function AboutPage() {
             <p>
               While working in the pest control industry, he has handled several customer audits, including ISO, FSSAI, BRCGS and AIB audits. He is deeply concerned about documentation before and after pest control, monitoring pest activity and delivering data-based results.
             </p>
-            <div className="founder-highlight">
-              <span>Experience</span>
-              <strong>Pest Management &amp; Compliance</strong>
-            </div>
           </div>
         </div>
       </section>

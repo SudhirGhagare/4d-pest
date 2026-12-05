@@ -16,6 +16,7 @@ const EMAIL = "4dpestcontrolservices@gmail.com";
 const ADDRESS = "Shop No. 03, H.N. 93, Mansar Road, Parsoda, Ramtek, Nagpur - 441106";
 const ADDRESS_MAP_URL = "https://www.google.com/maps?q=21.3943876,79.3036713&z=16&output=embed";
 const ADDRESS_LINK = "https://maps.app.goo.gl/3hKU2EG56tLfvVTU9";
+const GOOGLE_BUSINESS_PROFILE_URL = "https://share.google/YiZ6oKtsAh3qGocB3";
 
 function Logo() {
   return (
@@ -122,6 +123,7 @@ export default function App() {
             <a href="#about">About</a>
             <a href="/#services">Services</a>
             <a href="/#contact">Contact</a>
+            <a href={GOOGLE_BUSINESS_PROFILE_URL} target="_blank" rel="noreferrer">Google Business Profile</a>
           </nav>
           <div className="footer-contact">
             <h2>Contact Us</h2>
@@ -149,6 +151,7 @@ export default function App() {
             />
           </div>
         </div>
+        <p className="footer-copyright">© 2026 4D Pest Control Services. All rights reserved.</p>
       </footer>
     </div>
   );
